@@ -31,7 +31,6 @@ function updateReminders(reminders) {
     localStorage.setItem('reminders', JSON.stringify(reminders));
     renderReminders(reminders);
 }
-
 function renderReminders(reminders) {
     reminderResult.innerHTML = reminders.reverse().map(rem => `<button>${rem}</button>`).join('\n');
 }
@@ -46,3 +45,4 @@ reminderForm.addEventListener('submit', (e) => {
 removeLastBtn.addEventListener('click', (e) => {
     setReminders();
 })
+// function removeAny(id) {}
