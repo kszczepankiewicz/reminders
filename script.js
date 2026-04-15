@@ -41,6 +41,7 @@ reminderForm.addEventListener('submit', (e) => {
     e.preventDefault();
     const now = new Date();
     setReminders(now.toLocaleTimeString() + ' ' + reminderInput.value);
+    reminderInput.value = '';
 })
 removeLastBtn.addEventListener('click', (e) => {
     setReminders();
